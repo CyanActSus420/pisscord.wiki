@@ -10,4 +10,5 @@ you can press ctrl+r to reload your pisscord client after you make any changes t
 ## [theme-management]
 ### user_theme_file_name | String
 determines what theme the user wants to use
+
 default: "base_theme"
